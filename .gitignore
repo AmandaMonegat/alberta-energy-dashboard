@@ -1,0 +1,10 @@
+# Power BI cache files
+*.pbix.lock
+
+# Large raw data files 
+# data/raw/*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
